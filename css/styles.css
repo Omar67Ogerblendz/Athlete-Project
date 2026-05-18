@@ -17,7 +17,6 @@ body {
 
 .team-name {
     color: #ffb6c1;
-    letter-spacing: 3px;
     font-size: 1.2rem;
     margin-bottom: 10px;
 }
@@ -25,31 +24,10 @@ body {
 .player-name {
     font-family: 'Bebas Neue', sans-serif;
     font-size: 7rem;
-    line-height: 0.9;
 }
 
 .number {
     font-family: 'Bebas Neue', sans-serif;
     font-size: 5rem;
     color: #ffb6c1;
-}
-
-.player-image {
-    max-width: 500px;
-    border-radius: 20px;
-}
-
-@media (max-width: 768px) {
-
-    .player-name {
-        font-size: 4.5rem;
-    }
-
-    .number {
-        font-size: 3.5rem;
-    }
-
-    .text-center {
-        margin-bottom: 30px;
-    }
 }
